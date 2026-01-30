@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bablu Prasad Portfolio</title>
+
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0f1419">
+  <meta name="description" content="Portfolio of BABLU PRASAD — AI Data Engineer, Prompt Engineer, and Data Science Professional.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+  /* existing body + gradient-text styles here */
+
+  /* --- Glow Hover for Project Cards --- */
+  .project-card {
+    transition: all 0.3s ease;
+    transform: translateY(0);
+  }
+
+  .project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.4), 0 0 40px rgba(6, 182, 212, 0.2);
+    border-color: rgba(139, 92, 246, 0.6);
+  }
+</style>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 50%, #0f1419 100%);
+      color: #e5e7eb;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #8b5cf6, #06b6d4, #ec4899);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 700;
+    }
+  </style>
+  <style>
+  /* --- Glow Hover Animation (Projects, Experience, Skills, Education) --- */
+  .glow-card {
+    transition: all 0.3s ease;
+    transform: translateY(0);
+    border-color: rgba(139, 92, 246, 0.2);
+  }
+
+  .glow-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.4),
+                0 0 40px rgba(6, 182, 212, 0.25);
+    border-color: rgba(139, 92, 246, 0.6);
+  }
+</style>
+
+</head>
+
+<body class="scroll-smooth">
+
+  <!-- Sticky Navbar -->
+  <nav id="main-nav" class="sticky top-0 z-50 border-b border-gray-700/30 bg-gradient-to-b from-[#0f1419] via-[#0f1419]/95 to-transparent backdrop-blur-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <div class="flex items-center gap-3">
+          <img src="./assets/bablu_profie.jpeg" alt="Logo" class="h-8 w-8 rounded-full">
+          <span class="text-lg font-bold gradient-text hidden sm:inline">Bablu Prasad</span>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#about" class="text-gray-300 hover:text-white text-sm font-medium">About</a>
+          <a href="#experience" class="text-gray-300 hover:text-white text-sm font-medium">Experience</a>
+          <a href="#skills" class="text-gray-300 hover:text-white text-sm font-medium">Skills</a>
+          <a href="#projects" class="text-gray-300 hover:text-white text-sm font-medium">Projects</a>
+          <a href="#contact" class="text-gray-300 hover:text-white text-sm font-medium">Contact</a>
+        </div>
+
+        <!-- Mobile -->
+        <button class="md:hidden p-2 rounded-lg hover:bg-white/10 transition" id="mobile-toggle">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="hidden md:hidden pb-4 border-t border-gray-700/30" id="mobile-menu">
+        <div class="space-y-2">
+          <a href="#about" class="block px-3 py-2 rounded text-gray-300 hover:text-white hover:bg-white/5">About</a>
+          <a href="#experience" class="block px-3 py-2 rounded text-gray-300 hover:text-white hover:bg-white/5">Experience</a>
+          <a href="#skills" class="block px-3 py-2 rounded text-gray-300 hover:text-white hover:bg-white/5">Skills</a>
+          <a href="#projects" class="block px-3 py-2 rounded text-gray-300 hover:text-white hover:bg-white/5">Projects</a>
+          <a href="#contact" class="block px-3 py-2 rounded text-gray-300 hover:text-white hover:bg-white/5">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Portfolio Content -->
+  <main class="relative">
+
+    <!-- Profile Section -->
+    <section id="profile" class="min-h-[80vh] flex flex-col md:flex-row items-center justify-center gap-10 py-20 px-6 text-center md:text-left">
+      <img src="assets/bablu_profie.jpeg" alt="Bablu profile" class="w-40 h-40 rounded-full border-4 border-violet-500 shadow-lg">
+      <div>
+        <p class="text-gray-400 mb-2">Hello, I'm</p>
+        <h1 class="text-5xl font-bold gradient-text mb-2">Bablu Prasad</h1>
+        <p class="text-gray-400 text-lg mb-6">Data Science | Machine Learning | Python | SQL | Analytics | Visualization</p>
+        <div class="flex flex-wrap justify-center md:justify-start gap-4">
+          <a href="assets/Bablu_cv3.pdf" target="_blank" class="px-6 py-3 rounded-lg bg-violet-600 text-white font-semibold hover:bg-violet-700 transition">Download CV</a>
+          <a href="#contact" class="px-6 py-3 rounded-lg border border-violet-500 text-violet-300 hover:bg-violet-600/10 transition">Contact Info</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 border-t border-gray-700/30">
+      <div class="max-w-5xl mx-auto text-center px-6">
+        <h2 class="text-4xl font-bold gradient-text mb-6">About Me</h2>
+        <p class="text-gray-300 text-lg leading-relaxed">
+          Aspiring Data Scientist with hands-on experience in Python, SQL, machine learning, and data analysis. Skilled in exploratory data analysis, visualization, and building data-driven solutions. Passionate about learning, problem-solving, and applying analytical techniques to real-world challenges.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience 
+    <section id="experience" class="py-20 border-t border-gray-700/30 bg-gradient-to-b from-violet-900/10 to-transparent">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold gradient-text mb-12 text-center">Experience</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 shadow-lg glow-card">
+            <img src="assets/deloitte-logo.png" alt="Deloitte" class="w-32 mb-4">
+            <h3 class="text-xl font-semibold mb-2 text-white">Analytics and Cognitive Analyst</h3>
+            <p class="text-sm text-gray-400 mb-3">Deloitte Touche Tohmatsu India LLP (2022–2023)</p>
+            <ul class="text-gray-400 list-disc pl-5 space-y-2 text-sm">
+              <li>Collaborated with cross-functional teams to deliver tailored analytical solutions.</li>
+              <li>Led AI prompt writing for machine learning model enhancement.</li>
+              <li>Analyzed Big Data training impact for internal upskilling programs.</li>
+            </ul>
+          </div>
+          <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 shadow-lg glow-card">
+            <img src="assets/deloitte-logo.png" alt="Deloitte" class="w-32 mb-4">
+            <h3 class="text-xl font-semibold mb-2 text-white">Analytics and Cognitive Analyst Intern</h3>
+            <p class="text-sm text-gray-400 mb-3">Deloitte Touche Tohmatsu India LLP (2022)</p>
+            <ul class="text-gray-400 list-disc pl-5 space-y-2 text-sm">
+              <li>Trained in Azure, Data Factory, Python, and SQL for data integration.</li>
+              <li>Built ETL workflows and automation pipelines using Azure Data Factory.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Skills -->
+    <section id="skills" class="py-20 border-t border-gray-700/30">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold gradient-text mb-12">Skills</h2>
+        <div class="grid md:grid-cols-3 gap-8 text-left">
+          <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 glow-card">
+            <h3 class="text-lg font-semibold mb-2 text-white">Languages</h3>
+            <p class="text-gray-400 text-sm">Java, Python, C, SQL, JavaScript, HTML5, CSS3</p>
+          </div>
+          <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 glow-card">
+            <h3 class="text-lg font-semibold mb-2 text-white">Frameworks</h3>
+            <p class="text-gray-400 text-sm"> Pandas, NumPy, Seaborn, Matplotlib, Skit-learn</p>
+          </div>
+          <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 glow-card">
+            <h3 class="text-lg font-semibold mb-2 text-white">Tools/Platforms</h3>
+            <p class="text-gray-400 text-sm">Excel, Git, Tableau, Power BI, Jupyter Notebook</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20 border-t border-gray-700/30 bg-gradient-to-b from-violet-900/10 to-transparent">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold gradient-text mb-12">Projects</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 glow-card">
+            <h3 class="text-xl font-semibold mb-3 text-white">Global Energy Consumption Analysis</h3>
+            <p class="text-gray-400 text-sm mb-4">Analyzed global energy data to identify regional and fuel-based trends.
+Cleaned and prepared data using preprocessing techniques.
+Visualized key insights and renewable energy patterns.</p>
+            <a href="https://github.com/bprasad03/Global_Energy_Conusmption_EDA" target="_blank" class="text-violet-400 hover:text-violet-200 font-semibold text-sm">GitHub</a>
+          </div>
+          <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 glow-card">
+            <h3 class="text-xl font-semibold mb-3 text-white">Netflix Movies & TV Shows Data Analysis</h3>
+            <p class="text-gray-400 text-sm mb-4">Analyzed Netflix’s global dataset using SQL to extract business insights.
+
+Performed EDA on genres, ratings, and release trends across countries.
+
+Identified key content patterns, including Indian content growth and top genres.</p>
+            <a href="https://github.com/bprasad03/netflix-data-analysis-sql" target="_blank" class="text-violet-400 hover:text-violet-200 font-semibold text-sm">GitHub</a>
+          </div>
+          <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 glow-card">
+            <h3 class="text-xl font-semibold mb-3 text-white">Ludo Game</h3>
+            <p class="text-gray-400 text-sm mb-4">Developed a basic Ludo game using Python and the Tkinter GUI library.
+
+Implemented core game logic including dice rolling, token movement, and turn handling.
+
+Designed a simple, interactive graphical interface for gameplay.</p>
+            <a href="https://github.com/bprasad03/ludo_game" target="_blank" class="text-violet-400 hover:text-violet-200 font-semibold text-sm">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="py-20 border-t border-gray-700/30">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold gradient-text mb-12">Education</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 glow-card">
+            <img src="assets/Lovely_Professional_University_logo.png" class="w-32 mx-auto mb-3">
+            <h3 class="text-xl font-semibold text-white">B.Tech in Computer Science and Engineering</h3>
+            <p class="text-gray-400 text-sm">Lovely Professional University, Punjab (2023-present)</p>
+          </div>
+            <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 glow-card">
+            <img src="assets/narayana_logo.png" class="w-32 mx-auto mb-3">
+            <h3 class="text-xl font-semibold text-white">Intermediate</h3>
+            <p class="text-gray-400 text-sm">Sri Narayana Junior College, Shamshabad (2021–2023)</p>
+          </div>
+            <div class="bg-[#1b1f2f] p-6 rounded-xl border border-violet-600/20 glow-card">
+            <img src="assets/sanjoe-school.png" class="w-32 mx-auto mb-3">
+            <h3 class="text-xl font-semibold text-white">School</h3>
+            <p class="text-gray-400 text-sm">Sanjoe Public School,  Maheshwaram (2011–2021)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 border-t border-gray-700/30">
+      <div class="max-w-4xl mx-auto text-center px-6">
+        <h2 class="text-4xl font-bold gradient-text mb-8">Contact Me</h2>
+        <p class="text-gray-300 mb-6">Get in touch for collaboration, opportunities, or just to say hello.</p>
+        <a href="mailto:rahulprasad2823@gmail.com" class="px-8 py-4 bg-violet-600 text-white rounded-lg hover:bg-violet-700 transition font-semibold">
+          babluprasad1448@gmail.com
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-700/30 py-10 text-center text-sm text-gray-400">
+    <p>© 2025 Bablu Prasad. All rights reserved.</p>
+  </footer>
+
+  <!-- JS for mobile menu -->
+  <script>
+    document.getElementById('mobile-toggle')?.addEventListener('click', () => {
+      const menu = document.getElementById('mobile-menu');
+      menu?.classList.toggle('hidden');
+    });
+  </script>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>
